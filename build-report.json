@@ -1,8 +1,8 @@
 {
   "budgets": [],
-  "categories": {"audio":0,"engine":53513455,"models":13195914,"other":2668538,"scenes":684119,"scripts":114062,"textures":973280},
-  "created": "2026-12-20T14:02:37Z",
-  "download_bytes_gzip": 28040041,
+  "categories": {"audio":0,"engine":53513455,"models":13195914,"other":2668538,"scenes":684119,"scripts":114694,"textures":973280},
+  "created": "2026-12-20T15:27:56Z",
+  "download_bytes_gzip": 28040199,
   "editor_version": "nightly-20261219",
   "files": [
     {"bytes":7844,"path":"assets/animation/Hero.controller"},
@@ -106,14 +106,14 @@
     {"asset":"scripts/parkour/OrbitCamera.lua","bytes":2502,"path":"lua/parkour/OrbitCamera.lua"},
     {"asset":"scripts/parkour/PlayerInput.lua","bytes":1051,"path":"lua/parkour/PlayerInput.lua"},
     {"asset":"scripts/parkour/ProceduralBody.lua","bytes":13110,"path":"lua/parkour/ProceduralBody.lua"},
-    {"asset":"scripts/parkour/Sensor.lua","bytes":5864,"path":"lua/parkour/Sensor.lua"},
+    {"asset":"scripts/parkour/Sensor.lua","bytes":6496,"path":"lua/parkour/Sensor.lua"},
     {"asset":"scripts/parkour/Spring.lua","bytes":658,"path":"lua/parkour/Spring.lua"},
     {"asset":"scripts/parkour/Traverse.lua","bytes":5693,"path":"lua/parkour/Traverse.lua"},
     {"bytes":4820,"origin":"engine","path":"player-loader.js"},
     {"asset":"scenes/Gym.scene","bytes":211850,"path":"scenes/1629330159.jscn"},
     {"asset":"scenes/Main.scene","bytes":11312,"path":"scenes/3702693515.jscn"}
   ],
-  "id": "20261220-140237-prebuilt",
+  "id": "20261220-152756-prebuilt",
   "largest": [
     {"bytes":53292894,"category":"engine","path":"jasperengine-player-st.wasm"},
     {"bytes":13191728,"category":"models","path":"assets/je-cooked/models/4d79c240ca70fc5e426f31cfbc997c4a4c6dc85846f2953b1f1fd055b5ec4134.glb","source":"models/hero/hero.glb","source_bytes":15113396},
@@ -177,6 +177,6 @@
       "ui/hud.html": ["scenes/Gym.scene","entity:1109/UIDocumentComponent.filename","scene_component","HUD"]
     }
   },
-  "total_bytes": 71149368,
+  "total_bytes": 71150000,
   "version": 1
 }

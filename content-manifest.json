@@ -49,7 +49,7 @@
     {
       "entries": 105,
       "file": "content.jpak",
-      "sha256": "57d1eaae68d8b8ac69c0f183fb9c9458b8e5220fb9879b5bf50a4448a4da4fb5"
+      "sha256": "c965c8b5803167892c1bf5a27df03f9bc9acca49950affd5fea5325f1dcf4301"
     }
   ],
   "playerId": "web-wasm32-gles3-release-ui",
