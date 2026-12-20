@@ -1,0 +1,62 @@
+{
+  "allowPlayerMismatch": false,
+  "backend": "gles3",
+  "contentFormatVersion": "1.16",
+  "engineVersion": "nightly-20261219",
+  "files": {},
+  "method": "prebuilt",
+  "modules": [
+    "htmlui",
+    "runtimeshaders",
+    "physics3d",
+    "physics2d",
+    "navigation"
+  ],
+  "notices": [
+    "basisu",
+    "bcdec",
+    "box2d",
+    "clipper2",
+    "earcut",
+    "glslang",
+    "harfbuzz",
+    "joltphysics",
+    "json",
+    "lexbor",
+    "lua",
+    "luabridge3",
+    "lucide",
+    "lunasvg",
+    "meshoptimizer",
+    "monocypher",
+    "msdfgen",
+    "recastnavigation",
+    "rmlui",
+    "sheenbidi",
+    "sokol",
+    "soloud",
+    "spirv-cross",
+    "stb",
+    "thorvg",
+    "tinygltf",
+    "tinyobjloader",
+    "tinyxml2",
+    "transvoxel",
+    "xxhash",
+    "zstd"
+  ],
+  "packs": [
+    {
+      "entries": 105,
+      "file": "content.jpak",
+      "sha256": "57d1eaae68d8b8ac69c0f183fb9c9458b8e5220fb9879b5bf50a4448a4da4fb5"
+    }
+  ],
+  "playerId": "web-wasm32-gles3-release-ui",
+  "playerSha256": "",
+  "prefabs": [],
+  "scenes": [],
+  "schemaVersion": 1,
+  "shaders": [],
+  "startScene": 1629330159
+}
