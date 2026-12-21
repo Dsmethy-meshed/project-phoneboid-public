@@ -7,22 +7,33 @@
   "method": "prebuilt",
   "modules": [
     "htmlui",
+    "video",
     "runtimeshaders",
     "physics3d",
     "physics2d",
-    "navigation"
+    "navigation",
+    "noise",
+    "voxel",
+    "terrainworld",
+    "terrainedit",
+    "dialogue",
+    "inputscripts",
+    "vfx"
   ],
   "notices": [
     "basisu",
     "bcdec",
     "box2d",
     "clipper2",
+    "dav1d",
     "earcut",
+    "ffmpeg-headers",
     "glslang",
     "harfbuzz",
     "joltphysics",
     "json",
     "lexbor",
+    "libwebm",
     "lua",
     "luabridge3",
     "lucide",
@@ -30,6 +41,7 @@
     "meshoptimizer",
     "monocypher",
     "msdfgen",
+    "opus",
     "recastnavigation",
     "rmlui",
     "sheenbidi",
@@ -47,12 +59,12 @@
   ],
   "packs": [
     {
-      "entries": 118,
+      "entries": 181,
       "file": "content.jpak",
-      "sha256": "54da834302aef7f42535a15f93fc96de9b54b166111a75d1c8ad0edbbba46d18"
+      "sha256": "49cf5735e8446ab482bb6235e911d97dab6d7ac8ef5c15bdaacc9433153fe996"
     }
   ],
-  "playerId": "web-wasm32-gles3-release-ui",
+  "playerId": "web-wasm32-gles3-release",
   "playerSha256": "",
   "prefabs": [],
   "scenes": [],
