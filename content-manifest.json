@@ -59,9 +59,9 @@
   ],
   "packs": [
     {
-      "entries": 188,
+      "entries": 212,
       "file": "content.jpak",
-      "sha256": "a0fa33bdf7de4a42b88af3536a7775f451a4f6789078299df1b31be022cc24c6"
+      "sha256": "8429abcd1d575d2ade75e689563b714ccf00273620734b5860a12dff3e4f3314"
     }
   ],
   "playerId": "web-wasm32-gles3-release",
